@@ -1,1 +1,0 @@
-WIP testing a new page in style guide
