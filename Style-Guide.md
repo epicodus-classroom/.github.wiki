@@ -26,18 +26,22 @@ WIP
 :x: Don't use **bold** in place of sub heading.
 
 Don't:
-> ## [Submission](#submission)
-> **For full-time students,** Independent Projects must be submitted by the end of class on Friday at 5 pm.
->
->**For part-time students,** Independent Projects must be submitted on Sunday by the start of class at 9 am. 
+```markdown
+## [Submission](#submission)
+**For full-time students,** Independent Projects must be submitted by the end of class on Friday at 5 pm.
+
+**For part-time students,** Independent Projects must be submitted on Sunday by the start of class at 9 am.
+``` 
 
 Do:
-> ## [Submission](#submission)
-> ### full-time students
-> Independent Projects must be submitted by the end of class on Friday at 5 pm.
->
-> ### For part-time students
-> Independent Projects must be submitted on Sunday by the start of class at 9 am. 
+```markdown
+## [Submission](#submission)
+### full-time students
+Independent Projects must be submitted by the end of class on Friday at 5 pm.
+
+### For part-time students
+Independent Projects must be submitted on Sunday by the start of class at 9 am.
+``` 
 
 ---
 ---
